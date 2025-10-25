@@ -1,0 +1,44 @@
+---
+title: "Week 8 Write Up"
+format:
+  html: default
+  pdf: default
+  docx: default
+  rtf: default
+---
+Julia Liebell-McLean
+
+October 30, 2025
+
+## Figure 1
+
+For my first figure, I used the Supreme Court cases data set which is available, along with the codebook, [here](https://www.maxwell.syr.edu/research/article/supreme-court-cases). The vast majority of cases are from between 1947 and 2023. There are a handful of outliers from before 1947 that I ultimately dropped since I decided to limit my scope to nine decades.
+
+Here is Figure 1:
+![Figure 1](figures/scotus.png)
+
+For this graphic, I looked at nine decades. Ultimately, I decided to coming the 40s and 50s to make the graph less busy. I also did this because the data starts in 1947, so combining these made the number of cases in each bin more even (except for the 2020s which does have fewer).
+
+First, I identified the percentage of cases pertaining to civil rights that were decided by the Court in a given decade. That number, which ranges between 9.3% and 17.2%, is displayed for each decade in parentheses under the year on the x-axis. While civil rights cases made up less than a tenth of all cases in the 40s and 50s, the number grew to ~16% in 1960 and has remained largely steady since. My hope is that this gives the viewer a sense of the overall importance/prominence of civil rights cases for the Supreme Court across the decades.
+
+Next, I dropped the non-civil rights cases from the data set. I used the subtopics (e.g., age discrimination, freedom of speech, etc), and I determined the frequency of each subtopic among the civil rights cases that the Court decided. The graph shows this, giving each of the ten subtopics its own color. You can see that antigovernment cases were dominant in the 1940s and 50s, but have since laregly disappeared. Similarly, minority discrimination cases have diminished in frequency while gender discrimination case numbers have grown. Since the 1990s, voting cases have also become more prominent on the Supreme Court docket, and freedom of speech cases saw a large increase in the 2020s.
+
+## Figure 2
+
+Figure 2 takes [budget data from the United Kingdom](https://www.comparativeagendas.net/project/uk/datasets) and charts how much was spent on the top ten major functions between 2000-2005, taking an average yearly amount for the six-year period.
+
+![Figure 2](figures/ukbudget.png)
+
+The United Kingdom budget data is pretty bare bones. There is one number per policy agenda item per year. Moreover, only ten of the functions are represented (the ten that are visible on the chart above). I didn't appreciate just how simplified this data set was until I looked at data from Hungary (see below).
+
+As a result, the process to create this figure was not very complicated. I needed to group the data by function and year and take an average of the spending per poilcy function. I also graphed the data in billions, rather than millions, of 2003 UK pounds.
+
+## Figure 3
+
+For Figure 3, I wanted to take a different dataset of budget information and replicated the chart I made for the United Kingdom. Not many countries had any budget data available, but [Hungary's dataset](https://www.comparativeagendas.net/project/hungary/datasets) was quite robust.
+
+![Figure 3](figures/hunbudget.png)
+
+The Hungarian data includes multiple line items for the same policy function in a given year. There are also way more policy functions represented (twenty-one functions as opposed to ten for the UK). But grouping the data by policy function took care of all of that quickly. I used a similar yearly average calculation and divided by 1,000 to show the numbers in billions rather than millions.
+
+My biggest limitation here is that it would be nice to have the data graphed in comparable units. But, after spending several hours on the cleaning and graphing process, I lost steam to find a conversion between 2003 UK pounds and Hungarian Forint (especially because the codebook for the Hungarian budget data does not specify what year of Forint value to use). As a result, the two charts shed some insight on the policy priorities of the two countries but don't offer much information about their relative spending amounts.
